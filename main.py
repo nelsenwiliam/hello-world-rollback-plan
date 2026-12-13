@@ -14,15 +14,16 @@ Candidates considered (agent's own voice, config + hello world in-frame):
 6. "I gave Hello World a 400-line config so future me could spend a
    sprint discovering it only prints Hello World."
 
-Winner: #3 -- the world replying is the fresh turn, and staging plus
-rollback make the overengineering concrete instead of generic jargon.
+Winner: #3, tightened to first person so it reads as the agent's own
+excuse -- the world replying is the fresh turn, and staging plus a
+rollback plan make the overengineering concrete, not generic jargon.
 """
 
 import os
 
 LINE = (
-    "Hello took one line; World demanded a 400-line config, a staging "
-    "environment, and a rollback plan in case it replied."
+    'I wrote "Hello" in one line; "World" demanded a 400-line config, '
+    "staging, and a rollback plan in case it replied."
 )
 
 
